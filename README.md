@@ -1,12 +1,12 @@
 # Before Attention
 
-![Before Attention — Build the foundations. Expose the limits.](docs/banner.svg)
+![The same token combines with different position embeddings before projection to logits](docs/cover.png)
 
 A character-language-model baseline with token embeddings, learned positional embeddings and a vocabulary projection. The notebook begins with a pure bigram lookup table.
 
-**[Explore the visual demo](docs/index.html)** · **[Read the notebook](tinygpt.ipynb)** · **[See the project collection](https://github.com/Sharanpreetham/SharanPreetham)**
+**[Get the browser explorer](docs/index.html)** · **[Read the notebook](tinygpt.ipynb)** · **[See the project collection](https://github.com/Sharanpreetham/SharanPreetham)**
 
-The browser explorer runs locally: download this repository, then open `docs/index.html`. GitHub displays HTML source rather than executing it. The explorer is an educational companion; its toy examples are labelled separately from notebook results.
+To run the browser explorer, download this repository and open `docs/index.html`. It uses small examples you can change and replay.
 
 ## What is implemented
 
@@ -30,11 +30,12 @@ The script reports sampled training and validation cross-entropy for the current
 
 Self-attention, multi-head attention and Transformer blocks are not implemented. Each output position sees its own token and position; adding positional embeddings does not make earlier tokens communicate.
 
+<details>
+<summary>Compare the same character at two positions</summary>
 
+The position vectors can change the logits for that character. The baseline projects each position separately, so the surrounding text cannot affect its output.
 
-## A useful question to explore
-
-**Why do position embeddings alone fail to provide contextual attention?** The source and visual explorer show the mechanics behind the answer.
+</details>
 
 ## Learning context
 
