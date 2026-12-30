@@ -1,5 +1,7 @@
 # Before Attention
 
+> **Moved.** This project now lives in [zero-to-hero/5-embeddings](https://github.com/Sharanpreetham/zero-to-hero/tree/main/5-embeddings). This copy is archived and kept for its history.
+
 ![The same token combines with different position embeddings before projection to logits](docs/cover.png)
 
 A character-language-model baseline with token embeddings, learned positional embeddings and a vocabulary projection. The notebook begins with a pure bigram lookup table.
